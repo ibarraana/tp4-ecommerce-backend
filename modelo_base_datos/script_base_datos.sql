@@ -1,0 +1,2 @@
+DROP DATABASE IF EXISTS guia_backend;
+CREATE DATABASE guia_backend;
